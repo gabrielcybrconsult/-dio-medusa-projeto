@@ -1,0 +1,9 @@
+﻿2026-12-19 20:05:00 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: msfadmin Password: msfadmin [SUCCESS]
+
+Validação:
+$ ftp 192.168.56.102
+Name: msfadmin
+Password: msfadmin
+230 Login successful.
+ftp> pwd
+257 "/home/msfadmin"

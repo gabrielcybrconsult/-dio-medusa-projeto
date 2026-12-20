@@ -1,0 +1,7 @@
+﻿msfadmin
+admin
+user
+test
+service
+postgres
+ftp

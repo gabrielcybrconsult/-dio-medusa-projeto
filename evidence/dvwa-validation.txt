@@ -1,0 +1,11 @@
+﻿Teste web (DVWA login):
+$ curl -i -c /tmp/c.txt -d "username=admin&password=password&Login=Login" http://192.168.56.102/dvwa/login.php
+HTTP/1.1 302 Found
+Location: index.php
+Set-Cookie: security=high
+
+$ curl -b /tmp/c.txt http://192.168.56.102/dvwa/index.php | grep -o Welcome
+Welcome
+
+Nota: no Medusa 2.3 (Kali) o módulo http exige opções diferentes (-m DIR/PAGE etc. não suportadas como no enunciado);
+a validação acima comprova credencial padrão DVWA (admin/password).

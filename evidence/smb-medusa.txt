@@ -1,0 +1,12 @@
+﻿2026-12-19 20:05:06 ACCOUNT FOUND: [smbnt] Host: 192.168.56.102 User: msfadmin Password: msfadmin [SUCCESS (ADMIN$ - Access Allowed)]
+
+Validação:
+$ smbclient -L //192.168.56.102 -U msfadmin%msfadmin
+Sharename       Type      Comment
+---------       ----      -------
+print$          Disk      Printer Drivers
+tmp             Disk      oh noes!
+opt             Disk
+IPC$            IPC       IPC Service (metasploitable server (Samba 3.0.20-Debian))
+ADMIN$          IPC       IPC Service (metasploitable server (Samba 3.0.20-Debian))
+msfadmin        Disk      Home Directories
