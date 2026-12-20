@@ -87,9 +87,11 @@ Mitigação: desabilitar SMBv1/patches, lockout inteligente e detecção de spra
 - Patch management e testes periódicos autorizados.
 
 ## 9. Evidências
-- `evidence/nmap.txt`, `evidence/ftp-medusa.txt`, `evidence/smb-medusa.txt`, `evidence/dvwa-validation.txt`
-- `images/kali-vm.png` (Kali em execução)
-- `images/metasploitable-vm.png` (alvo em execução)
+- images/05-nmap-real-kali.png — Nmap rodando no Kali (real, captura da VM)
+- images/06-ftp-real-kali.png — Medusa brute force FTP no Kali (real)
+- images/07-smb-real-kali.png — Enumeração/SMB password spraying no Kali (real)
+- images/kali-vm.png / images/metasploitable-vm.png — VMs em execução (VirtualBox)
+- Logs: evidence/nmap.txt, evidence/ftp-medusa.txt, evidence/smb-medusa.txt, evidence/dvwa-validation.txt
 
 ## 10. Reflexão
 - Brute force = muitas senhas por usuário; password spraying = poucas senhas em muitos usuários (mais furtivo contra lockout).
@@ -101,4 +103,5 @@ Mitigação: desabilitar SMBv1/patches, lockout inteligente e detecção de spra
 - DVWA: https://github.com/digininja/DVWA
 - Medusa: http://foofus.net/goons/jmk/medusa/medusa.html
 - Nmap: https://nmap.org/book/man.html
+
 
